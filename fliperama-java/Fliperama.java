@@ -15,13 +15,13 @@ public class Fliperama {
         System.out.println("=========================================");
     }
 
-    static voit titulo(String texto) {
+    static void titulo(String texto) {
         linha();
         System.out.println("   " + texto);
         linha();
     }
 
-    static int lerInteiro(String texto) {
+    static int lerInteiro() {
         int numero = -1;
 
         if (teclado.hasNextInt()) {
@@ -61,11 +61,11 @@ public class Fliperama {
         opcao = lerNumero("Sua escolha", 0, 3);
         while (opcao != 0) {
             if (opcao == 1) {
-                System.out.printnl("O jogo entra na Fase 3.");
+                System.out.println("O jogo entra na Fase 3.");
             } else if (opcao == 2) {
-                System.out.printnl("O cadastro entra na Fase 2.");
+                System.out.println("O cadastro entra na Fase 2.");
             } else {
-                System.out.printnl("A lista entra na Fase 2.");
+                System.out.println("A lista entra na Fase 2.");
             }
             mostrarMenu();
             opcao = lerNumero("Sua escolha", 0, 3);
